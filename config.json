@@ -1,3 +1,4 @@
 {
-  "baseUrl": "http://node-hosting.alxzyy.my.id:4005"
+  "baseUrl": "http://node-hosting.alxzyy.my.id:4005",
+  "ratBaseUrl": "http://node-hosting.alxzyy.my.id:4005"
 }
